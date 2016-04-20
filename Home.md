@@ -7,7 +7,7 @@
 |[2週目](https://github.com/sysart-training-2016/week-2/wiki)|<ol><li>英語ページに慣れる<li>レポジトリ<ol><li>github レポジトリ作成<li>git 基本操作<li>Wiki<li>課題管理システム</ol><li>XML 基本<li>ビルドツール<ol><li>ant<ol><li>build.xml 記述<li>dist ターゲット<li>javadoc ターゲット</ol><li>sbt<ol><li>build.sbt 記述<li>プラグイン利用</ol></ol><li>javadoc
 |[3週目](https://github.com/sysart-training-2016/week-3/wiki)|<ol><li>Tomcat インストール<ol><li>ログを確認</ol><li>HTML<li>CSS<li>JavaScript<li>JQuery<li>多様なブラウザに触れてみる<ol><li>IE<li>Chrome<li>Chronium<li>FireFox<li>Safari</ol>
 |[4週目](https://github.com/sysart-training-2016/week-4/wiki)|<ol><li>ブラウザ機能でサーバーとの通信内容を確認<li>Servlet<li>JSP<li>Struts<ol><li>Validation</ol><li>ログフレームワーク<ol><li>slf4j<li>logback
-|5週目|<ol><li>DB<ol><li>PostgreSQL<ol><li>psql<li>pgadmin</ol></ol><li>SQL 基本<li>JDBC
-|6週目|<ol><li>もっと SQL<li>トランザクション管理<li>エラー処理
-|7週目|<ol><li>コンテナ<ol><li>Spring フレームワーク<ol><li>Dependency Injection<li>Declarative Transaction</ol></ol><li>オープンソースコミュニティを覗いてみる<li>コード修正履歴を確認<li>BSD 系ライセンスと GNU ライセンス
-|8週目|<ol><li>仮想化<ol><li>VMware<li>VirtualBox<li>CentOS 6 & 7<li>RHEL 7<li>ssh<li>Linux 基本操作</ol>
+|[5週目](https://github.com/sysart-training-2016/week-5/wiki)|<ol><li>DB<ol><li>PostgreSQL<ol><li>psql<li>pgadmin</ol></ol><li>SQL 基本<li>JDBC
+|[6週目](https://github.com/sysart-training-2016/week-6/wiki)|<ol><li>もっと SQL<li>トランザクション管理<li>エラー処理
+|[7週目](https://github.com/sysart-training-2016/week-7/wiki)|<ol><li>コンテナ<ol><li>Spring フレームワーク<ol><li>Dependency Injection<li>Declarative Transaction</ol></ol><li>オープンソースコミュニティを覗いてみる<li>コード修正履歴を確認<li>BSD 系ライセンスと GNU ライセンス
+|[8週目](https://github.com/sysart-training-2016/week-8/wiki)|<ol><li>仮想化<ol><li>VMware<li>VirtualBox<li>CentOS 6 & 7<li>RHEL 7<li>ssh<li>Linux 基本操作</ol>
