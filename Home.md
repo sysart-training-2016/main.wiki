@@ -10,4 +10,4 @@
 |[5週目](https://github.com/sysart-training-2016/week-5/wiki)|<ol><li>DB<ol><li>PostgreSQL<ol><li>psql<li>pgadmin</ol></ol><li>SQL 基本<li>JDBC
 |[6週目](https://github.com/sysart-training-2016/week-6/wiki)|<ol><li>もっと SQL<li>トランザクション管理<li>エラー処理
 |[7週目](https://github.com/sysart-training-2016/week-7/wiki)|<ol><li>コンテナ<ol><li>Spring フレームワーク<ol><li>Dependency Injection<li>Declarative Transaction</ol></ol><li>オープンソースコミュニティを覗いてみる<li>コード修正履歴を確認<li>BSD 系ライセンスと GNU ライセンス
-|[8週目](https://github.com/sysart-training-2016/week-8/wiki)|<ol><li>仮想化<ol><li>VMware<li>VirtualBox<li>CentOS 6 & 7<li>RHEL 7<li>ssh<li>Linux 基本操作</ol>
+|[8週目](https://github.com/sysart-training-2016/week-8/wiki)|<ol><li>仮想化<ol><li>VMware<li>VirtualBox<li>CentOS 6 & 7<li>RHEL<li>ssh<li>Linux 基本操作</ol>
